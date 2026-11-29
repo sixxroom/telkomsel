@@ -65,7 +65,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $methodName = 'Pulsa';
 
     if ($methodId > 0) {
-        $m = $pdo->prepare("SELECT id, name FROM payment_methods
+        $m = $pdo->prepare("SELECT id, name FROM payment_methodsa
                             WHERE id = ? AND group_name IN ('mbanking','bank')");
         $m->execute([$methodId]);
         $row = $m->fetch();
