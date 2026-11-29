@@ -1,5 +1,5 @@
 telkomsel :
-http://localhost/telkomsel/index.php
+http://localhost/telkomsel/index.phphttp://localhost/telkomsel/index.php
 
 digit angka telepon 10 hingga 12
 
